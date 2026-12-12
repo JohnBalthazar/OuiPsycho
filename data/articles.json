@@ -1,5 +1,32 @@
 [
   {
+    "id": "james-belmont-heart-of-the-beast",
+    "title": "James Belmont sur le divan : psychologie du héros de Heart Of The Beast",
+    "type": "article",
+    "excerpt": "Un ex-forces spéciales, un chien de combat à la retraite et 300 km d'Alaska. Derrière le survival de David Ayer se cache un cas d'école : hypervigilance, blessure morale et pouvoir thérapeutique du lien homme-animal.",
+    "date": "2026-12-12",
+    "date_modified": "2026-12-12",
+    "category": "Nos héros sur le divan",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/puztnabshdhvrd2hsn1x",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageGravity": "none",
+    "imageLayout": "top",
+    "readTime": 8,
+    "author": "John Balthazar",
+    "tags": [
+      "stress-post-traumatique",
+      "cinema",
+      "resilience",
+      "lien-homme-animal",
+      "veterans",
+      "chien-assistance"
+    ],
+    "metaDescription": "Heart of the Beast : analyse psychologique de James Belmont, entre stress post-traumatique, hypervigilance et lien avec son chien Odin. Plus un quiz.",
+    "articles_lies": [],
+    "status": "published"
+  },
+  {
     "id": "therapie-visio-telephone-presentiel",
     "title": "Visio, téléphone ou cabinet : la thérapie est-elle aussi efficace à distance ?",
     "type": "article",

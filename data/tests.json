@@ -1,5 +1,19 @@
 [
   {
+    "id": "james-belmont-heart-of-the-beast-quiz",
+    "title": "James Belmont sur le divan : psychologie du héros de Heart Of The Beast",
+    "desc": "Un ex-forces spéciales, un chien de combat à la retraite et 300 km d'Alaska. Derrière le survival de David Ayer se cache un cas d'école :…",
+    "emoji": "🦸",
+    "color": "#1F4E6B",
+    "catLabel": "Nos héros sur le divan",
+    "duration": "5 min",
+    "testUrl": "tests/james-belmont-heart-of-the-beast-quiz.html",
+    "articleUrl": "articles/james-belmont-heart-of-the-beast/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/puztnabshdhvrd2hsn1x",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "therapie-visio-telephone-presentiel-quiz",
     "title": "Visio, téléphone ou cabinet : la thérapie est-elle aussi efficace à distance ?",
     "desc": "Les méta-analyses sont formelles : à distance, la psychothérapie fait jeu égal avec le cabinet. Mais « équivalent en moyenne » ne veut pas…",
@@ -136,7 +150,7 @@
     "testUrl": "tests/styles-attachement-quiz.html",
     "articleUrl": "articles/styles-attachement/",
     "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/zfnstskn4pckicr0pwoi",
-    "isNew": true,
+    "isNew": false,
     "status": "published"
   },
   {
