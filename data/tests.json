@@ -1,5 +1,19 @@
 [
   {
+    "id": "psychologie-du-masculinisme-quiz",
+    "title": "Psychologie du masculinisme : dans la tête de la manosphère",
+    "desc": "Avant d'être une idéologie, le masculinisme est la rencontre entre une souffrance masculine bien réelle et une réponse aussi séduisante que…",
+    "emoji": "🧠",
+    "color": "#1F4E6B",
+    "catLabel": "Émotions & identité",
+    "duration": "5 min",
+    "testUrl": "tests/psychologie-du-masculinisme-quiz.html",
+    "articleUrl": "articles/psychologie-du-masculinisme/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/d5xkqvfkzujmwbrfcjw6",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "james-belmont-heart-of-the-beast-quiz",
     "title": "James Belmont sur le divan : psychologie du héros de Heart Of The Beast",
     "desc": "Un ex-forces spéciales, un chien de combat à la retraite et 300 km d'Alaska. Derrière le survival de David Ayer se cache un cas d'école :…",
