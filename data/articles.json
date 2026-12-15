@@ -1,5 +1,31 @@
 [
   {
+    "id": "picsou-sur-le-divan",
+    "title": "Picsou sur le divan : psychologie d'un canard millionnaire",
+    "type": "article",
+    "excerpt": "",
+    "date": "2026-12-15",
+    "date_modified": "2026-12-15",
+    "category": "Nos héros sur le divan",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/xy8u4kinl720zalpkosh",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageGravity": "none",
+    "imageLayout": "top",
+    "readTime": 6,
+    "author": "John Balthazar",
+    "tags": [
+      "psychologie de l'argent",
+      "aversion à la perte",
+      "bonheur",
+      "comparaison sociale",
+      "culture pop"
+    ],
+    "metaDescription": "",
+    "articles_lies": [],
+    "status": "scheduled"
+  },
+  {
     "id": "bon-travail-collegues-chiants",
     "title": "Comment faire du bon travail avec des collègues chiants ?",
     "type": "article",
