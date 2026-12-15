@@ -1,5 +1,19 @@
 [
   {
+    "id": "picsou-sur-le-divan-quiz",
+    "title": "Picsou sur le divan : psychologie d'un canard millionnaire",
+    "desc": "Il nage dans l'or, tremble pour chaque centime et chérit une pièce de dix cents plus que sa fortune entière. Et si le canard le plus riche…",
+    "emoji": "🦸",
+    "color": "#1F4E6B",
+    "catLabel": "Nos héros sur le divan",
+    "duration": "5 min",
+    "testUrl": "tests/picsou-sur-le-divan-quiz.html",
+    "articleUrl": "articles/picsou-sur-le-divan/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/xy8u4kinl720zalpkosh",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "psychologie-du-masculinisme-quiz",
     "title": "Psychologie du masculinisme : dans la tête de la manosphère",
     "desc": "Avant d'être une idéologie, le masculinisme est la rencontre entre une souffrance masculine bien réelle et une réponse aussi séduisante que…",
