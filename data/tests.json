@@ -1,5 +1,19 @@
 [
   {
+    "id": "doctor-doom-sur-le-divan-psychologie-savant-fou-quiz",
+    "title": "Doctor Doom sur le divan : Psychologie d'un savant fou",
+    "desc": "Le 16 décembre 2026, Doctor Doom prend le pouvoir sur les écrans avec Avengers : Doomsday. Derrière le masque de fer et la vendetta contre…",
+    "emoji": "👹",
+    "color": "#7a3b3b",
+    "catLabel": "Les monstres sur le divan",
+    "duration": "5 min",
+    "testUrl": "tests/doctor-doom-sur-le-divan-psychologie-savant-fou-quiz.html",
+    "articleUrl": "articles/doctor-doom-sur-le-divan-psychologie-savant-fou/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/ipwndetpxwgjikzxmhsx",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "picsou-sur-le-divan-quiz",
     "title": "Picsou sur le divan : psychologie d'un canard millionnaire",
     "desc": "Il nage dans l'or, tremble pour chaque centime et chérit une pièce de dix cents plus que sa fortune entière. Et si le canard le plus riche…",
@@ -164,7 +178,7 @@
     "testUrl": "tests/comment-survivre-a-une-rupture-quiz.html",
     "articleUrl": "articles/comment-survivre-a-une-rupture/",
     "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/bzakf1la4sc2lmdxxnah",
-    "isNew": true,
+    "isNew": false,
     "status": "published"
   },
   {
