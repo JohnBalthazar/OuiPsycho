@@ -1,5 +1,19 @@
 [
   {
+    "id": "couple-quand-faut-il-se-quitter-quiz",
+    "title": "Couple : quand faut-il se quitter ?",
+    "desc": "Les disputes ne sont pas le signal. Le mépris, la solitude à deux et les réparations qui échouent, si. Ce que la science du couple dit…",
+    "emoji": "💬",
+    "color": "#b5546a",
+    "catLabel": "Relations",
+    "duration": "5 min",
+    "testUrl": "tests/couple-quand-faut-il-se-quitter-quiz.html",
+    "articleUrl": "articles/couple-quand-faut-il-se-quitter/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/sdk3p3l8e6wjptalq6fq",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "doctor-doom-sur-le-divan-psychologie-savant-fou-quiz",
     "title": "Doctor Doom sur le divan : Psychologie d'un savant fou",
     "desc": "Le 16 décembre 2026, Doctor Doom prend le pouvoir sur les écrans avec Avengers : Doomsday. Derrière le masque de fer et la vendetta contre…",
