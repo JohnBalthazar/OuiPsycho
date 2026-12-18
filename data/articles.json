@@ -1,5 +1,31 @@
 [
   {
+    "id": "couple-heureux-sans-faire-lamour",
+    "title": "Peut-on vraiment être heureux en couple sans faire l'amour ?",
+    "type": "article",
+    "excerpt": "La norme voudrait qu'un couple heureux soit un couple qui fait l'amour. La recherche raconte une histoire plus subtile — où la tendresse, le consentement et l'accord mutuel pèsent bien plus lourd que la fréquence des rapports.",
+    "date": "2026-12-18",
+    "date_modified": "2026-12-18",
+    "category": "Sexo",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/su4ve4msvz0aei4u4gzy",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageGravity": "none",
+    "imageLayout": "top",
+    "readTime": 8,
+    "author": "John Balthazar",
+    "tags": [
+      "couple",
+      "sexualite",
+      "desir",
+      "asexualite",
+      "intimite"
+    ],
+    "metaDescription": "Peut-on être heureux en couple sans sexualité ? Ce que dit la science du désir, de l'asexualité et de l'injonction à faire l'amour. Avec un quiz.",
+    "articles_lies": [],
+    "status": "published"
+  },
+  {
     "id": "couple-quand-faut-il-se-quitter",
     "title": "Couple : quand faut-il se quitter ?",
     "type": "article",

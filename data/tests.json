@@ -1,5 +1,19 @@
 [
   {
+    "id": "couple-heureux-sans-faire-lamour-quiz",
+    "title": "Peut-on vraiment être heureux en couple sans faire l'amour ?",
+    "desc": "La norme voudrait qu'un couple heureux soit un couple qui fait l'amour. La recherche raconte une histoire plus subtile — où la tendresse,…",
+    "emoji": "❤️",
+    "color": "#b5546a",
+    "catLabel": "Sexo",
+    "duration": "5 min",
+    "testUrl": "tests/couple-heureux-sans-faire-lamour-quiz.html",
+    "articleUrl": "articles/couple-heureux-sans-faire-lamour/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/su4ve4msvz0aei4u4gzy",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "couple-quand-faut-il-se-quitter-quiz",
     "title": "Couple : quand faut-il se quitter ?",
     "desc": "Les disputes ne sont pas le signal. Le mépris, la solitude à deux et les réparations qui échouent, si. Ce que la science du couple dit…",
@@ -178,7 +192,7 @@
     "testUrl": "tests/freud-sur-le-divan-quiz.html",
     "articleUrl": "articles/freud-sur-le-divan/",
     "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/mydgmwbp3dkqtxo77k26",
-    "isNew": true,
+    "isNew": false,
     "status": "published"
   },
   {
