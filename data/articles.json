@@ -1,5 +1,31 @@
 [
   {
+    "id": "est-ce-que-la-taille-compte-vraiment",
+    "title": "Est-ce que la taille ça compte vraiment ? La science et la psychologie répondent !",
+    "type": "article",
+    "excerpt": "C'est l'une des questions les plus tapées dans Google, toujours à 2h du matin, toujours en navigation privée. Bonne nouvelle : la science a répondu, et les chiffres sont beaucoup moins dramatiques que le silence qui entoure le sujet.",
+    "date": "2026-12-19",
+    "date_modified": "2026-12-19",
+    "category": "Relations",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/x4rb5ggmyathjokv50ft",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageGravity": "none",
+    "imageLayout": "top",
+    "readTime": 8,
+    "author": "John Balthazar",
+    "tags": [
+      "sexualite",
+      "image-du-corps",
+      "estime-de-soi",
+      "dysmorphophobie",
+      "couple"
+    ],
+    "metaDescription": "Moyennes réelles, préférences mesurées, anatomie et dysmorphophobie : ce que la science dit vraiment de la taille du pénis, sans complaisance ni panique.",
+    "articles_lies": [],
+    "status": "published"
+  },
+  {
     "id": "couple-heureux-sans-faire-lamour",
     "title": "Peut-on vraiment être heureux en couple sans faire l'amour ?",
     "type": "article",
