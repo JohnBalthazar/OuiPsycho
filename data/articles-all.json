@@ -2359,7 +2359,7 @@
     "id": "ecrans-lumiere-bleue-sommeil",
     "title": "Écrans et lumière bleue : ce que dit vraiment la science",
     "type": "article",
-    "excerpt": "",
+    "excerpt": "La lumière bleue retarde bien la sécrétion de mélatonine — ce n'est pas un mythe marketing. Mais son ampleur réelle, et la part qui revient au contenu plutôt qu'à la lumière elle-même, méritent d'être précisées.",
     "date": "2026-12-20",
     "date_modified": "2026-12-20",
     "category": "Sommeil",
@@ -2377,13 +2377,13 @@
       "ecrans",
       "melatonine"
     ],
-    "metaDescription": "",
+    "metaDescription": "Lumière bleue et sommeil : ce que montre l'étude Harvard de référence, l'ampleur réelle de l'effet, et ce qui compte vraiment pour bien dormir.",
     "articles_lies": [
       "bien-dormir-guide-complet",
       "hygiene-de-sommeil",
       "dette-de-sommeil"
     ],
-    "status": "scheduled"
+    "status": "published"
   },
   {
     "id": "est-ce-que-la-taille-compte-vraiment",
