@@ -1,5 +1,19 @@
 [
   {
+    "id": "ecran-sante-mentale-quiz",
+    "title": "Écran et santé mentale : c'est la vie ou c'est fatal ?",
+    "desc": "4h11 d'écran par jour pour les 6-17 ans, un smartphone dès 9 ans… Fléau du siècle ou panique morale ? Ce que disent vraiment les chiffres…",
+    "emoji": "🌿",
+    "color": "#2f86b7",
+    "catLabel": "Bien-être",
+    "duration": "5 min",
+    "testUrl": "tests/ecran-sante-mentale-quiz.html",
+    "articleUrl": "articles/ecran-sante-mentale/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/bsagrlaoi5xke3gxrtir",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "couple-heureux-sans-faire-lamour-quiz",
     "title": "Peut-on vraiment être heureux en couple sans faire l'amour ?",
     "desc": "La norme voudrait qu'un couple heureux soit un couple qui fait l'amour. La recherche raconte une histoire plus subtile — où la tendresse,…",

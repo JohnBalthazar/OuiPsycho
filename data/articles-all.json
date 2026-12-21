@@ -2331,7 +2331,7 @@
     "id": "ecran-sante-mentale",
     "title": "Écran et santé mentale : c'est la vie ou c'est fatal ?",
     "type": "article",
-    "excerpt": "",
+    "excerpt": "4h11 d'écran par jour pour les 6-17 ans, un smartphone dès 9 ans… Fléau du siècle ou panique morale ? Ce que disent vraiment les chiffres les plus récents.",
     "date": "2026-12-21",
     "date_modified": "2026-12-21",
     "category": "Bien-être",
@@ -2351,9 +2351,9 @@
       "sommeil",
       "adolescents"
     ],
-    "metaDescription": "",
+    "metaDescription": "Écrans et santé mentale : 4h11 par jour, sommeil rogné, langage menacé… Ce que disent les chiffres récents, entre consensus net et idées reçues.",
     "articles_lies": [],
-    "status": "scheduled"
+    "status": "published"
   },
   {
     "id": "ecrans-lumiere-bleue-sommeil",
