@@ -1,5 +1,34 @@
 [
   {
+    "id": "toc-ou-anxiete-difference",
+    "title": "TOC ou anxiété : comment faire la différence",
+    "type": "article",
+    "excerpt": "Vérifier plusieurs fois que la porte est fermée n'est pas forcément un TOC. Mais où s'arrête l'inquiétude ordinaire, et où commence le trouble obsessionnel-compulsif ? La distinction, précise, change tout pour le traitement.",
+    "date": "2026-12-23",
+    "date_modified": "2026-12-23",
+    "category": "Troubles Psy",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/mm0dwa8ma5cof6kxkmko",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageGravity": "none",
+    "imageLayout": "top",
+    "readTime": 7,
+    "author": "John Balthazar",
+    "tags": [
+      "anxiete",
+      "toc",
+      "trouble-anxieux-generalise",
+      "troubles-anxieux"
+    ],
+    "metaDescription": "TOC ou anxiété généralisée : différences cliniques, critères diagnostiques (DSM-5) et pourquoi la distinction change l'approche thérapeutique.",
+    "articles_lies": [
+      "trouble-anxieux-generalise",
+      "anxiete-anticipatoire",
+      "anxiete-de-sante-hypocondrie"
+    ],
+    "status": "published"
+  },
+  {
     "id": "pere-noel-sur-le-divan",
     "title": "Le Père Noël sur le divan : psychologie d'un vieux barbu se déplaçant en traîneau",
     "type": "article",
