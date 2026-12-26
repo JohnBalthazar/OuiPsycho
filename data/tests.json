@@ -1,5 +1,19 @@
 [
   {
+    "id": "terminator-sur-le-divan-quiz",
+    "title": "Terminator sur le divan : Psychologie d'un cyborg",
+    "desc": "Il ne ressent rien, ne s'arrête jamais et reviendra, c'est promis. Quarante ans après sa naissance, le Terminator éclaire nos peurs des…",
+    "emoji": "🦸",
+    "color": "#1F4E6B",
+    "catLabel": "Nos héros sur le divan",
+    "duration": "5 min",
+    "testUrl": "tests/terminator-sur-le-divan-quiz.html",
+    "articleUrl": "articles/terminator-sur-le-divan/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/wfowtrugpc92ywpemyy8",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "ecran-sante-mentale-quiz",
     "title": "Écran et santé mentale : c'est la vie ou c'est fatal ?",
     "desc": "4h11 d'écran par jour pour les 6-17 ans, un smartphone dès 9 ans… Fléau du siècle ou panique morale ? Ce que disent vraiment les chiffres…",
@@ -164,7 +178,7 @@
     "testUrl": "tests/difference-de-libido-quand-le-couple-craque-quiz.html",
     "articleUrl": "articles/difference-de-libido-quand-le-couple-craque/",
     "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/slddq8a1qvdy7rpkvwwb",
-    "isNew": true,
+    "isNew": false,
     "status": "published"
   },
   {

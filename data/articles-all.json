@@ -2245,7 +2245,7 @@
     "id": "terminator-sur-le-divan",
     "title": "Terminator sur le divan : Psychologie d'un cyborg",
     "type": "article",
-    "excerpt": "",
+    "excerpt": "Il ne ressent rien, ne s'arrête jamais et reviendra, c'est promis. Quarante ans après sa naissance, le Terminator éclaire nos peurs des machines, notre besoin d'attachement… et notre relation toute neuve avec l'intelligence artificielle.",
     "date": "2026-12-26",
     "date_modified": "2026-12-26",
     "category": "Nos héros sur le divan",
@@ -2264,11 +2264,11 @@
       "attachement",
       "stress-post-traumatique"
     ],
-    "metaDescription": "",
+    "metaDescription": "Terminator sur le divan : vallée de l'étrange, Sarah Connor en psychiatrie, un cyborg devenu père et nos liens avec l'IA. Analyse psy et quiz.",
     "articles_lies": [
       "dr-house-sur-le-divan"
     ],
-    "status": "scheduled"
+    "status": "published"
   },
   {
     "id": "toc-ou-anxiete-difference",
