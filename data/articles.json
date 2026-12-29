@@ -1,5 +1,31 @@
 [
   {
+    "id": "luffy-sur-le-divan",
+    "title": "Monkey D. Luffy sur le divan : psychologie du héros de One Piece",
+    "type": "article",
+    "excerpt": "Il veut devenir « Roi des Pirates » — c'est-à-dire l'homme le plus libre du monde. Derrière le sourire et le corps élastique de Monkey D. Luffy se cachent l'autonomie, le lien aux autres, la résilience et une authenticité désarmante. Le héros de One Piece sur le divan.",
+    "date": "2026-12-29",
+    "date_modified": "2026-12-29",
+    "category": "Nos héros sur le divan",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/ie0rx8mjnnmbq3azctda",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageGravity": "none",
+    "imageLayout": "top",
+    "readTime": 6,
+    "author": "John Balthazar",
+    "tags": [
+      "one piece",
+      "luffy",
+      "motivation intrinsèque",
+      "appartenance",
+      "culture pop"
+    ],
+    "metaDescription": "Liberté, motivation intrinsèque, nakama, résilience : que révèle la psychologie du héros de One Piece ? Monkey D. Luffy et son chapeau de paille sur le divan.",
+    "articles_lies": [],
+    "status": "published"
+  },
+  {
     "id": "terminator-sur-le-divan",
     "title": "Terminator sur le divan : Psychologie d'un cyborg",
     "type": "article",

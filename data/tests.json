@@ -1,5 +1,19 @@
 [
   {
+    "id": "luffy-sur-le-divan-quiz",
+    "title": "Monkey D. Luffy sur le divan : psychologie du héros de One Piece",
+    "desc": "Il veut devenir « Roi des Pirates » — c'est-à-dire l'homme le plus libre du monde. Derrière le sourire et le corps élastique de Monkey D.…",
+    "emoji": "🦸",
+    "color": "#1F4E6B",
+    "catLabel": "Nos héros sur le divan",
+    "duration": "5 min",
+    "testUrl": "tests/luffy-sur-le-divan-quiz.html",
+    "articleUrl": "articles/luffy-sur-le-divan/",
+    "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/ie0rx8mjnnmbq3azctda",
+    "isNew": true,
+    "status": "published"
+  },
+  {
     "id": "terminator-sur-le-divan-quiz",
     "title": "Terminator sur le divan : Psychologie d'un cyborg",
     "desc": "Il ne ressent rien, ne s'arrête jamais et reviendra, c'est promis. Quarante ans après sa naissance, le Terminator éclaire nos peurs des…",
