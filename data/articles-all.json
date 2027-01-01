@@ -2188,7 +2188,7 @@
     "id": "chronotype-matin-soir",
     "title": "Chronotype : lève-tôt, couche-tard ou entre les deux ?",
     "type": "article",
-    "excerpt": "",
+    "excerpt": "Ce n'est pas un manque de discipline si vous n'êtes productif qu'après 22h — c'est peut-être votre horloge biologique. Le chronotype est en partie génétique, et le comprendre change tout à la façon d'organiser ses journées.",
     "date": "2027-01-01",
     "date_modified": "2027-01-01",
     "category": "Sommeil",
@@ -2206,13 +2206,13 @@
       "rythme-circadien",
       "horloge-biologique"
     ],
-    "metaDescription": "",
+    "metaDescription": "Chronotype : définition, test de référence (MEQ), part génétique, et comment organiser son quotidien en fonction de son horloge biologique.",
     "articles_lies": [
       "bien-dormir-guide-complet",
       "sieste-duree-ideale",
       "dette-de-sommeil"
     ],
-    "status": "scheduled"
+    "status": "published"
   },
   {
     "id": "luffy-sur-le-divan",
