@@ -164,7 +164,7 @@
     "testUrl": "tests/meilleurs-livres-tdah-comparatif-quiz.html",
     "articleUrl": "articles/meilleurs-livres-tdah-comparatif/",
     "image": "https://res.cloudinary.com/druutw29p/image/upload/f_auto,q_auto,w_1200/ouipsycho/articles/lgrrrcpsv7qmevef3gb5",
-    "isNew": true,
+    "isNew": false,
     "status": "published"
   },
   {
